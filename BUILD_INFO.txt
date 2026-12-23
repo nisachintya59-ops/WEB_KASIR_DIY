@@ -1,0 +1,39 @@
+WEB KASIR MR.DIY — FINAL PACKAGE
+Build: 10 Desember 2026
+Framework: CodeIgniter 4.7.7
+Target lokasi: MR.DIY Entrop, Jayapura
+
+Modul lengkap:
+- Login Admin/Kasir, session validation, CSRF, role access
+- Dashboard dan ringkasan penjualan 7 hari
+- Master barang dan kategori
+- Pengelolaan akun kasir
+- Profil satu toko
+- POS/keranjang, metode pembayaran, hitung uang diterima dan kembalian
+- Riwayat dan detail transaksi
+- Cetak struk thermal 58 mm
+- Laporan rentang tanggal dan export CSV
+- Profil akun dan ganti password
+
+Database memakai tujuh tabel yang sudah disediakan di file SQL:
+pengguna, toko, kasir, kategori, barang, transaksi, detail_transaksi.
+Tidak ada kolom stok pada rancangan database sumber, sehingga paket ini tidak melakukan pengelolaan stok.
+
+Akun pengembangan:
+Admin: admin / AdminDIY2026!
+Kasir: indah / KasirDIY2026!
+Ganti password setelah login.
+
+Catatan instalasi:
+- Sesuaikan password MySQL pada .env.
+- Jika database db_web_kasir_diy sudah diimpor sebelumnya, jangan impor SQL atau menjalankan migration/seeder ulang.
+- PHP 8.2+ dengan ekstensi intl, mbstring, mysqli, fileinfo, json diperlukan.
+- Jalankan: php spark serve
+- Buka: http://localhost:8080
+
+Pemeriksaan build:
+- 97 file PHP lolos php -l.
+- public/assets/js/app.js lolos node --check.
+- Semua handler route yang dideklarasikan ditemukan.
+- Pendaftaran rute CI4 berhasil dibaca pada pemeriksaan build.
+- Integrasi MySQL dan pengujian browser belum dijalankan pada lingkungan build ini.
